@@ -64,7 +64,13 @@ const INFO = {
 			link: "https://github.com/uluc130/littlelemon",
 		},
 
-		
+		{
+			title: "BudgetMore",
+			description: "A personal finance and budgeting application built with SwiftUI and Firebase. Track income and expenses, manage budgets, share finances with others and gain insights into your financial health.",
+			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/swift/swift.png",
+			linkText: "Explore Project",
+			link: "/projects/budgetmore",	
+		},
 	],
 	eduDetails: [
 		{
