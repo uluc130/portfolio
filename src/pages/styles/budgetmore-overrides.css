@@ -1,0 +1,138 @@
+/* Compact BudgetMore hero with the official app icon */
+.bm-hero {
+    position: relative;
+    padding: 42px 25px 38px;
+}
+
+.bm-hero-content {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.bm-hero-app-icon {
+    display: block;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 20px;
+    border-radius: 18px;
+    object-fit: cover;
+    box-shadow: 0 10px 28px rgba(28, 35, 90, 0.22);
+}
+
+.bm-hero-badge {
+    margin-bottom: 4px;
+}
+
+.bm-hero h1 {
+    margin: 16px 0;
+}
+
+.bm-hero-buttons {
+    margin-top: 25px;
+}
+
+.bm-hero-platform {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+}
+
+/* Replace the previous tall decorative visual with a compact brand mark */
+.bm-hero-visual,
+.bm-visual-card,
+.bm-visual-decoration {
+    display: none;
+}
+
+/* Privacy and Support links */
+.bm-resources {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 920px;
+    margin: 80px auto;
+}
+
+.bm-resource-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    min-width: 0;
+    padding: 30px;
+    background: var(--bm-card);
+    border: 1px solid var(--bm-border);
+    border-radius: 20px;
+    box-shadow: var(--bm-shadow);
+}
+
+.bm-resource-icon {
+    display: flex;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #EEF0FF;
+    color: var(--bm-primary);
+    font-size: 22px;
+}
+
+.bm-resource-card h2 {
+    margin: 2px 0 10px;
+    color: var(--bm-text);
+    font-size: 21px;
+}
+
+.bm-resource-card p {
+    color: var(--bm-muted);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.bm-resource-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    color: var(--bm-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bm-resource-card a:hover {
+    color: var(--bm-primary-dark);
+}
+
+@media (max-width: 768px) {
+    .bm-resources {
+        grid-template-columns: 1fr;
+        margin: 65px auto;
+    }
+}
+
+@media (max-width: 550px) {
+    .bm-hero {
+        padding: 34px 20px 30px;
+    }
+
+    .bm-hero-app-icon {
+        width: 68px;
+        height: 68px;
+        border-radius: 16px;
+    }
+
+    .bm-hero h1 {
+        font-size: clamp(38px, 10vw, 52px);
+    }
+
+    .bm-resource-card {
+        gap: 16px;
+        padding: 23px;
+    }
+}

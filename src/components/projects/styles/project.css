@@ -70,3 +70,126 @@
 		height: 300px;
 	}
 }
+
+
+/* Featured BudgetMore project */
+.project-featured {
+	width: 100%;
+	min-height: 290px;
+	box-sizing: border-box;
+	border: 1px solid rgba(66, 91, 210, 0.14);
+	border-radius: 22px;
+	background: linear-gradient(115deg, #f3f5ff 0%, #ffffff 58%, #eef1ff 100%);
+	opacity: 1;
+	overflow: hidden;
+	transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.project-featured:hover {
+	box-shadow: 0 14px 36px rgba(50, 70, 160, 0.10);
+	transform: translateY(-2px);
+}
+
+.project-featured-content {
+	padding: 34px 40px;
+	max-width: 850px;
+}
+
+.project-featured-brand {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.project-featured-icon {
+	width: 68px;
+	height: 68px;
+	border-radius: 16px;
+	object-fit: cover;
+	box-shadow: 0 5px 16px rgba(44, 63, 150, 0.16);
+}
+
+.project-featured-label {
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 1.4px;
+	color: #566bd7;
+}
+
+.project-featured-title {
+	margin: 20px 0 4px;
+	font-size: 32px;
+	line-height: 1.2;
+	font-weight: 800;
+	color: var(--primary-color);
+}
+
+.project-featured-tagline {
+	margin: 0 0 12px;
+	font-size: 17px;
+	font-weight: 600;
+	color: #566bd7;
+}
+
+.project-featured-description {
+	max-width: 760px;
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.7;
+	color: var(--secondary-color);
+}
+
+.project-featured-tech {
+	margin-top: 17px;
+	font-size: 13px;
+	font-weight: 700;
+	color: #626b88;
+}
+
+.project-featured-tech span {
+	padding: 0 7px;
+	color: #8c98d8;
+}
+
+.project-featured-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 22px;
+	margin-top: 25px;
+}
+
+.project-featured-explore {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 18px;
+	border-radius: 10px;
+	background: #5369df;
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 700;
+	text-decoration: none;
+	transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.project-featured-explore:hover {
+	background: #4056c8;
+	transform: translateY(-1px);
+}
+
+.project-featured-coming-soon {
+	color: #626b88;
+	font-size: 13px;
+	font-weight: 700;
+}
+
+@media (max-width: 600px) {
+	.project-featured { min-height: 0; }
+	.project-featured-content { padding: 25px 22px; }
+	.project-featured-icon { width: 58px; height: 58px; border-radius: 14px; }
+	.project-featured-title { font-size: 27px; }
+	.project-featured-tagline { font-size: 15px; }
+	.project-featured-description { font-size: 14px; }
+	.project-featured-actions { align-items: flex-start; flex-direction: column; gap: 14px; }
+}

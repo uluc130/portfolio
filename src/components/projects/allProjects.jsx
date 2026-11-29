@@ -16,17 +16,28 @@ const AllProjects = () => {
 				title="Latest Work"
 				body={
 		<div className="all-projects-container">
-			{INFO.projects.map((project, index) => (
-				<div className="all-projects-project" key={index}>
-					<Project
-						logo={project.logo}
-						title={project.title}
-						description={project.description}
-						linkText={project.linkText}
-						link={project.link}
-					/>
-				</div>
-			))}
+			{[
+				...INFO.projects.filter((project) => project.title === "BudgetMore"),
+				...INFO.projects.filter((project) => project.title !== "BudgetMore"),
+			].map((project, index) => {
+				const isFeatured = project.title === "BudgetMore";
+
+				return (
+					<div
+						className={`all-projects-project${isFeatured ? " all-projects-project-featured" : ""}`}
+						key={project.title || index}
+					>
+						<Project
+							logo={project.logo}
+							title={project.title}
+							description={project.description}
+							linkText={project.linkText}
+							link={project.link}
+							featured={isFeatured}
+						/>
+					</div>
+				);
+			})}
 		</div>
 		}
 		/>
