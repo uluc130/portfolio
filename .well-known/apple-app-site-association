@@ -1,14 +1,11 @@
 {
   "applinks": {
+    "apps": [],
     "details": [
       {
-        "appIDs": [
-          "5W36A265LV.com.uluchosgelen.BudgetMore"
-        ],
-        "components": [
-          {
-            "/": "/invite/*"
-          }
+        "appID": "5W36A265LV.com.uluchosgelen.BudgetMore",
+        "paths": [
+          "/invite/*"
         ]
       }
     ]
