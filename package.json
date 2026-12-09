@@ -33,7 +33,7 @@
 	"scripts": {
 		"start": "react-scripts start",
 		"build": "react-scripts build",
-		"postbuild": "node -e \"const fs=require('fs');for(const r of ['projects/budgetmore','projects/budgetmore/privacy','projects/budgetmore/support']){fs.mkdirSync('build/'+r,{recursive:true});fs.copyFileSync('build/index.html','build/'+r+'/index.html')}\"",
+		"postbuild": "node -e \"const fs=require('fs');for(const r of ['about','projects','articles','contact','projects/budgetmore','projects/budgetmore/privacy','projects/budgetmore/support']){fs.mkdirSync('build/'+r,{recursive:true});fs.copyFileSync('build/index.html','build/'+r+'/index.html')}\"",
 		"predeploy": "npm run build",
 		"deploy": "gh-pages -d build --dotfiles",
 		"test": "react-scripts test",

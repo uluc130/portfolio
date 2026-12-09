@@ -67,7 +67,7 @@
 
 @media (max-width: 600px) {
 	.project {
-		height: 300px;
+		height: auto;
 	}
 }
 
@@ -185,7 +185,7 @@
 }
 
 @media (max-width: 600px) {
-	.project-featured { min-height: 0; }
+	.project-featured { min-height: 0; height: auto; }
 	.project-featured-content { padding: 25px 22px; }
 	.project-featured-icon { width: 58px; height: 58px; border-radius: 14px; }
 	.project-featured-title { font-size: 27px; }
