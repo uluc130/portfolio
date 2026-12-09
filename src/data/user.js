@@ -5,7 +5,7 @@ const INFO = {
 		title: "Portfolio by Uluc Hosgelen",
 		name: "Uluc Hosgelen",
 		email: "uluchosgelen@gmail.com",
-		logo: "uluc-logo3.png",
+		logo: "/uluc-logo3.png",
 	},
 
 	socials: {

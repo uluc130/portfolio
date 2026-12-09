@@ -36,7 +36,7 @@ const BudgetMorePrivacy = () => {
                         <div className="bm-privacy-header">
                             <h1>Privacy Policy</h1>
                             <h2>BudgetMore</h2>
-                            <p>Last Updated: November 29, 2026</p>
+                            <p>Last Updated: December 9, 2026</p>
                         </div>
 
                         <div className="bm-privacy-content">
@@ -68,6 +68,7 @@ const BudgetMorePrivacy = () => {
                                     <li>Categories and subcategories</li>
                                     <li>Budget amounts and financial goals</li>
                                     <li>Budget settings and preferences</li>
+                                    <li>Recurring transaction rules</li>
                                 </ul>
                                 <p>
                                     You enter your financial information manually. BudgetMore
@@ -98,13 +99,31 @@ const BudgetMorePrivacy = () => {
                                     We do not collect or store your full payment card details.
                                 </p>
 
-                                <h3>Technical and Security Information</h3>
+                                <h3>Technical, Diagnostic and Security Information</h3>
                                 <p>
                                     Our service providers may process technical information needed
                                     to operate and secure the App, including information related to
                                     authentication, application integrity, device and operating
                                     system compatibility, and service requests. BudgetMore uses
                                     Firebase App Check as part of its application security measures.
+                                </p>
+                                <p>
+                                    BudgetMore uses Firebase Crashlytics to receive crash reports.
+                                    A crash report contains technical information such as the
+                                    device model, operating system version, app version, and the
+                                    state of the App at the time of the crash. Crash reports are
+                                    not linked to your name or email address and are used only to
+                                    find and fix problems.
+                                </p>
+                                <p>
+                                    The current version of the App also includes Firebase Analytics
+                                    and Firebase Performance Monitoring. They may automatically
+                                    collect anonymous usage information (such as app opens and
+                                    session length), performance measurements (such as app start
+                                    time and network response times), and an app instance
+                                    identifier. This information is not linked to your name or
+                                    email address, is not used for advertising, and is not used to
+                                    track you across other apps or websites.
                                 </p>
                             </section>
 
@@ -114,16 +133,18 @@ const BudgetMorePrivacy = () => {
                                 <ul>
                                     <li>Create and manage your account.</li>
                                     <li>Record and display your income, expenses, and budgets.</li>
+                                    <li>Create recurring transactions from the rules you set up.</li>
                                     <li>Synchronize your data across supported devices.</li>
                                     <li>Provide shared budgets and invitations.</li>
                                     <li>Provide and manage Premium features.</li>
                                     <li>Verify subscription status and restore purchases.</li>
+                                    <li>Find and fix crashes and performance problems.</li>
                                     <li>Maintain the security and reliability of the App.</li>
                                     <li>Respond to support requests.</li>
                                 </ul>
                                 <p>
-                                    BudgetMore does not use Firebase Analytics in its current
-                                    iOS application.
+                                    BudgetMore does not use your information for advertising and
+                                    does not track you across other companies' apps or websites.
                                 </p>
                             </section>
 
@@ -135,8 +156,10 @@ const BudgetMorePrivacy = () => {
                                 <p>
                                     We use Firebase Authentication for account management,
                                     Cloud Firestore to store and synchronize app data,
-                                    Cloud Functions for backend operations, and Firebase
-                                    App Check for application security.
+                                    Cloud Functions for backend operations, Firebase App Check
+                                    for application security, Firebase Crashlytics for crash
+                                    reporting, and Firebase Analytics and Performance Monitoring
+                                    for anonymous usage and performance information.
                                 </p>
 
                                 <h3>RevenueCat</h3>
@@ -207,7 +230,10 @@ const BudgetMorePrivacy = () => {
                                     identifiers, user identifiers, event types, processing statuses,
                                     and timestamps. They are used to prevent duplicate processing
                                     and maintain subscription synchronization, and are retained only
-                                    for as long as reasonably necessary for these purposes.
+                                    for as long as reasonably necessary for these purposes. Crash
+                                    reports and anonymous usage and performance information are
+                                    kept by Firebase for a limited period according to Firebase's
+                                    retention settings.
                                 </p>
                                 <p>
                                     Deleting your BudgetMore account does not automatically cancel

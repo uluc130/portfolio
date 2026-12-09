@@ -33,8 +33,9 @@
 	"scripts": {
 		"start": "react-scripts start",
 		"build": "react-scripts build",
+		"postbuild": "node -e \"const fs=require('fs');for(const r of ['projects/budgetmore','projects/budgetmore/privacy','projects/budgetmore/support']){fs.mkdirSync('build/'+r,{recursive:true});fs.copyFileSync('build/index.html','build/'+r+'/index.html')}\"",
 		"predeploy": "npm run build",
-		"deploy": "gh-pages -d build",
+		"deploy": "gh-pages -d build --dotfiles",
 		"test": "react-scripts test",
 		"eject": "react-scripts eject"
 	},
@@ -61,6 +62,7 @@
 		"tabWidth": 4
 	},
 	"devDependencies": {
+		"eslint-plugin-jest": "^27.9.0",
 		"gh-pages": "^6.1.1"
 	}
 }
