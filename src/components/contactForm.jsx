@@ -1,53 +1,70 @@
 import React, { useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
+import ReCAPTCHA from 'react-google-recaptcha';
 import styled from 'styled-components';
 
+import { EMAILJS, RECAPTCHA_SITE_KEY } from '../data/contact';
+
+const emptyValues = { name: "", email: "", message: "" };
 
 export const ContactUs = () => {
   const form = useRef();
-  const [formValues, setFormValues] = useState({
-    name: "",
-    email: "",
-    message: ""
-    
-  });
+  const recaptcha = useRef();
+  const [formValues, setFormValues] = useState(emptyValues);
+  const [sending, setSending] = useState(false);
+
+  const update = (field) => (e) =>
+    setFormValues({ ...formValues, [field]: e.target.value });
 
   const sendEmail = (e) => {
     e.preventDefault();
 
-    
-    
+    // The reCAPTCHA widget puts its token in a hidden "g-recaptcha-response"
+    // field inside the form; EmailJS verifies it on its server when
+    // reCAPTCHA is enabled in the template settings.
+    if (RECAPTCHA_SITE_KEY && !recaptcha.current?.getValue()) {
+      alert("Please confirm that you are not a robot.");
+      return;
+    }
 
-    emailjs.sendForm('service_gxnhh6a', 'template_jzsnuwp', form.current, 'uIfBK9_5KYV5ozxkF')
+    setSending(true);
+    emailjs.sendForm(EMAILJS.serviceId, EMAILJS.templateId, form.current, EMAILJS.publicKey)
     .then((result) => {
         console.log(result.text);
-        alert("Your message has been sent successfully")
-        setFormValues({
-            name: "",
-            email: "",
-            message: "",
-            
-          });
+        alert("Your message has been sent successfully");
+        setFormValues(emptyValues);
     }, (error) => {
         console.log(error.text);
+        alert("Sorry, your message could not be sent. Please try again or email me directly.");
+    })
+    .finally(() => {
+        recaptcha.current?.reset();
+        setSending(false);
     });
-
-}
-
+  };
 
   return (
     <StyledContactForm>
         <form ref={form} onSubmit={sendEmail}>
+        {/* Extra fields for the default EmailJS template ({{to_name}}, {{from_name}}, {{reply_to}}) */}
+        <input type="hidden" name="to_name" value="Uluc" />
+        <input type="hidden" name="from_name" value={formValues.name} />
+        <input type="hidden" name="reply_to" value={formValues.email} />
         <label>Name</label>
-        <input type="text" name="user_name" value={formValues.name}
-          onChange={(e) =>
-            setFormValues({ ...formValues, name: e.target.value })}/>
-        <label>Email</label> 
-        <input type="email" name="user_email" required />
+        <input type="text" name="user_name" value={formValues.name} required
+          onChange={update("name")} />
+        <label>Email</label>
+        <input type="email" name="user_email" value={formValues.email} required
+          onChange={update("email")} />
         <label>Message</label>
-        <textarea name="message" required />
-        <input type="submit" value="Send" />
-        
+        <textarea name="message" value={formValues.message} required
+          onChange={update("message")} />
+        {RECAPTCHA_SITE_KEY && (
+          <div className="recaptcha">
+            <ReCAPTCHA ref={recaptcha} sitekey={RECAPTCHA_SITE_KEY} />
+          </div>
+        )}
+        <input type="submit" value={sending ? "Sending..." : "Send"} disabled={sending} />
         </form>
     </StyledContactForm>
   );
@@ -100,13 +117,21 @@ const StyledContactForm = styled.div`
       margin-top: 1rem;
     }
 
+    .recaptcha {
+      margin-top: 1rem;
+    }
+
     input[type="submit"] {
-      
       margin-top: 2rem;
       cursor: pointer;
       background: #6DA4AA;
       color: white;
       border: none;
+
+      &:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
     }
   }
 `;
