@@ -11,4 +11,4 @@ export const EMAILJS = {
 // Create it at https://www.google.com/recaptcha/admin and put the SECRET key
 // only in EmailJS (Template > Settings > reCAPTCHA V2), never here.
 // While this is empty the form works without the checkbox.
-export const RECAPTCHA_SITE_KEY = "";
+export const RECAPTCHA_SITE_KEY = "6LfwKkUuAAAAAJbZZU-KqPZlBZQKyToBJwEDPdP5";
