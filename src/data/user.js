@@ -66,10 +66,10 @@ const INFO = {
 
 		{
 			title: "BudgetMore",
-			description: "A personal finance and budgeting application built with SwiftUI and Firebase. Track income and expenses, manage budgets, share finances with others and gain insights into your financial health.",
+			description: "A personal finance and budgeting app for iPhone, Android and the web, built with SwiftUI, React Native and Firebase. Track income and expenses, manage budgets, share finances with others and gain insights into your financial health.",
 			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/swift/swift.png",
 			linkText: "Explore Project",
-			link: "/projects/budgetmore",	
+			link: "https://budgetmore.app",
 		},
 	],
 	eduDetails: [

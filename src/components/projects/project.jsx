@@ -25,10 +25,10 @@ const Project = (props) => {
 					<p className="project-featured-description">{description}</p>
 					<div className="project-featured-tech">SwiftUI <span>·</span> Firebase <span>·</span> RevenueCat</div>
 					<div className="project-featured-actions">
-						<Link to={link} className="project-featured-explore">
+						<a href={link} className="project-featured-explore">
 							{linkText || "Explore BudgetMore"}
 							<FontAwesomeIcon icon={faArrowRight} />
-						</Link>
+						</a>
 						<span className="project-featured-coming-soon" aria-label="Coming soon to the App Store">
 							App Store · Coming soon
 						</span>
