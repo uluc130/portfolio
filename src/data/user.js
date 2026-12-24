@@ -11,7 +11,7 @@ const INFO = {
 	socials: {
 		twitter: "https://twitter.com/uluc130/",
 		github: "https://github.com/uluc130/",
-		linkedin: "https://www.linkedin.com/in/uluc-hosgelen-6894761b/",
+		linkedin: "https://www.linkedin.com/in/uluchosgelen/",
 		instagram: "https://instagram.com/uluc130/",
 		stackoverflow: "https://stackoverflow.com/",
 		facebook: "https://facebook.com/"
@@ -26,7 +26,7 @@ const INFO = {
 
 	about: {
 		title: "I’m Uluç Hoşgelen. I live in Istanbul.",
-		description: "I’m the General Manager of Megatek, which imports and exports machinery and materials for the footwear and leather goods industry. Over 20+ years there I have worked across sales, purchasing, import-export and business development, mainly with Italian and other European manufacturers. I also co-founded Ecco Cosmetics, the exclusive distributor of the Italian haircare brand Jean Paul Mynè in Türkiye from 2019 to 2022. I’m now building a specialist distribution and retail business for premium endurance sports and performance nutrition brands in Türkiye.",
+		description: "I’m the General Manager of Megatek, which imports and exports machinery and materials for the footwear and leather goods industry. In more than 20 years there, I have worked across sales, purchasing, import-export and business development, mainly with Italian and other European manufacturers. I also co-founded Ecco Cosmetics, the exclusive distributor of the Italian haircare brand Jean Paul Mynè in Türkiye from 2019 to 2022. I’m now building a specialist distribution and retail business for premium endurance sports and performance nutrition brands in Türkiye.",
 		current: "Alongside my commercial work, I build mobile and web apps with Swift, SwiftUI, React Native and Firebase. My latest project is BudgetMore, a personal finance app for iPhone, Android and the web.",
 		interest: "I enjoy working with data, databases and APIs, and I like using technology to solve practical business problems.",
 	},
