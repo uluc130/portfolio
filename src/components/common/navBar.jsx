@@ -32,6 +32,15 @@ const NavBar = (props) => {
 							</li>
 							<li
 								className={
+									active === "endurance"
+										? "nav-item active"
+										: "nav-item"
+								}
+							>
+								<Link to="/endurance">Endurance</Link>
+							</li>
+							<li
+								className={
 									active === "projects"
 										? "nav-item active"
 										: "nav-item"

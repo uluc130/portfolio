@@ -39,12 +39,13 @@ const Projects = () => {
 					</div>
 					<div className="projects-container">
 						<div className="title projects-title">
-							Have a look at my latest work
+							Business and software projects
 						</div>
 
 						<div className="subtitle-projects-subtitle">
-							I've worked on these projects over my learning journey
-							and I'm proud of the progress I've made. 
+							From building a new venture in endurance sports to
+							designing and shipping apps, here is what I'm working
+							on and what I've built along the way.
 						</div>
 
 						<div className="projects-list">

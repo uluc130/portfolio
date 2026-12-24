@@ -58,7 +58,7 @@ const About = () => {
 									<ul>
 										<li>I am a triathlete. One sport was not enough, so I swim, bike and run 🏊🚴‍♂️🏃‍♂️</li>
 										<li>My experience in sport, has taught me the importance of hard work, dedication, and perseverance and planning.</li>
-										<li>I am fluent in Turkish, English, French an Italian</li>
+										<li>I am fluent in Turkish, English, French and Italian</li>
 										<li>I am very proud to be father to a sweet girl, and husband to a lovely wife.</li>
 										<li>My favorite colors are 🟨🟥 </li>
 									</ul>
@@ -79,7 +79,7 @@ const About = () => {
 								<div className="about-image-container">
 									<div className="about-image-wrapper">
 										<img
-											src="about.jpeg"
+											src="/about.jpeg"
 											alt="about"
 											className="about-image"
 										/>

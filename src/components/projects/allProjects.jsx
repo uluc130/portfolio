@@ -1,47 +1,47 @@
 import React from "react";
+import { faProjectDiagram } from "@fortawesome/free-solid-svg-icons";
 
 import Project from "./project";
-
-import INFO from "../../data/user";
 import Card from "../common/card";
-import { faBriefcase, faCertificate, faProjectDiagram, faSchool } from "@fortawesome/free-solid-svg-icons";
+import INFO from "../../data/user";
 
 import "./styles/allProjects.css";
-import { faRProject } from "@fortawesome/free-brands-svg-icons";
 
 const AllProjects = () => {
 	return (
 		<Card
-				icon={faProjectDiagram}
-				title="Latest Work"
-				body={
-		<div className="all-projects-container">
-			{[
-				...INFO.projects.filter((project) => project.title === "BudgetMore"),
-				...INFO.projects.filter((project) => project.title !== "BudgetMore"),
-			].map((project, index) => {
-				const isFeatured = project.title === "BudgetMore";
+			icon={faProjectDiagram}
+			title="Latest Work"
+			body={INFO.projectCategories.map((category) => {
+				const projects = INFO.projects.filter(
+					(project) => project.category === category
+				);
+				const sorted = [
+					...projects.filter((project) => project.featured),
+					...projects.filter((project) => !project.featured),
+				];
 
 				return (
-					<div
-						className={`all-projects-project${isFeatured ? " all-projects-project-featured" : ""}`}
-						key={project.title || index}
-					>
-						<Project
-							logo={project.logo}
-							title={project.title}
-							description={project.description}
-							linkText={project.linkText}
-							link={project.link}
-							featured={isFeatured}
-						/>
-					</div>
+					<section key={category}>
+						<h2 className="all-projects-category">{category}</h2>
+						<div className="all-projects-container">
+							{sorted.map((project) => (
+								<div
+									className={`all-projects-project${
+										project.featured
+											? " all-projects-project-featured"
+											: ""
+									}`}
+									key={project.title}
+								>
+									<Project {...project} />
+								</div>
+							))}
+						</div>
+					</section>
 				);
 			})}
-		</div>
-		}
 		/>
-
 	);
 };
 

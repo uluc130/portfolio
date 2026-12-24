@@ -16,7 +16,7 @@ const Works = () => {
 				body={<div className="works-body">
 					<div className="work">
 						<img
-							src="bogazici-university-logo.jpeg"
+							src="/bogazici-university-logo.jpeg"
 							alt="bogazici"
 							className="work-image" />
 						<div className="work-title">Bogazici University</div>
@@ -28,7 +28,7 @@ const Works = () => {
 
 					<div className="work">
 						<img
-							src="Galatasaray_highschool_logo.png"
+							src="/Galatasaray_highschool_logo.png"
 							alt="twitter"
 							className="work-image" />
 						<div className="work-title">Galatasaray Highschool</div>

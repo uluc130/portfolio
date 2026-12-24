@@ -2,7 +2,7 @@
 // writes static redirect pages for BudgetMore URLs that moved to budgetmore.app.
 const fs = require("fs");
 
-for (const r of ["about", "projects", "articles", "contact"]) {
+for (const r of ["about", "endurance", "projects", "articles", "contact"]) {
 	fs.mkdirSync("build/" + r, { recursive: true });
 	fs.copyFileSync("build/index.html", "build/" + r + "/index.html");
 }

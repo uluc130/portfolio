@@ -18,7 +18,7 @@ const Certifications = () => {
 						<div className="work">
 							
 							<img
-								src="coursera-Logo_600x600.svg.png"
+								src="/coursera-Logo_600x600.svg.png"
 								alt="bogazici"
 								className="work-image" />
 							<div className="work-title">Meta iOS Developer Specialization</div>
@@ -32,7 +32,7 @@ const Certifications = () => {
 						<Link to={INFO.certifications[1].link} style={{ textDecoration: 'none' }}>
 						<div className="work">
 							<img
-								src="Udemy-Logo.png"
+								src="/Udemy-Logo.png"
 								alt="udemy"
 								className="work-image" />
 							<div className="work-title">SwiftUI & Node.JS FullStack</div>

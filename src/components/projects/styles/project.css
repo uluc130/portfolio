@@ -34,6 +34,11 @@
 	width: 100%;
 }
 
+.project-logo-icon {
+	height: 28px;
+	color: #3f7a81;
+}
+
 .project-title {
 	font-family: var(--secondary-font);
 	color: var(--primary-color);
@@ -72,7 +77,7 @@
 }
 
 
-/* Featured BudgetMore project */
+/* Featured projects */
 .project-featured {
 	width: 100%;
 	min-height: 290px;
@@ -182,6 +187,55 @@
 	color: #626b88;
 	font-size: 13px;
 	font-weight: 700;
+}
+
+.project-featured-symbol {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: #3f7a81;
+	color: #ffffff;
+	font-size: 30px;
+}
+
+.project-featured-gold {
+	border-color: rgba(138, 106, 31, 0.2);
+	background: linear-gradient(115deg, #fdf8ea 0%, #ffffff 58%, #f8f2e2 100%);
+}
+
+.project-featured-gold .project-featured-symbol {
+	background: #8a6a1f;
+}
+
+.project-featured-gold .project-featured-label,
+.project-featured-gold .project-featured-tagline {
+	color: #8a6a1f;
+}
+
+.project-featured-gold .project-featured-tech span {
+	color: #c2a45a;
+}
+
+.project-featured-endurance {
+	border-color: rgba(63, 122, 129, 0.2);
+	background: linear-gradient(115deg, #eef7f7 0%, #ffffff 58%, #fdf8e6 100%);
+}
+
+.project-featured-endurance .project-featured-label,
+.project-featured-endurance .project-featured-tagline {
+	color: #3f7a81;
+}
+
+.project-featured-endurance .project-featured-tech span {
+	color: #6da4aa;
+}
+
+.project-featured-endurance .project-featured-explore {
+	background: #3f7a81;
+}
+
+.project-featured-endurance .project-featured-explore:hover {
+	background: #32636a;
 }
 
 @media (max-width: 600px) {
