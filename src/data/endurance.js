@@ -18,7 +18,7 @@ const ENDURANCE = {
 				},
 				{
 					label: "Athlete’s perspective",
-					text: "finisher of five 70.3 triathlons, two marathons (personal best 3:38:50) and three intercontinental swims: the Bosphorus twice and the Dardanelles once",
+					text: "finisher of five IRONMAN 70.3 triathlons, two marathons (personal best 3:38:50) and three intercontinental swims: the Bosphorus twice and the Dardanelles once",
 				},
 				{
 					label: "Community",
