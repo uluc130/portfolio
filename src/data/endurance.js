@@ -40,6 +40,10 @@ const ENDURANCE = {
 			photo: "/images/team/kaan.jpg",
 			items: [
 				{
+					label: "Commercial experience",
+					text: "15+ years in international trade, including at Megatek with Uluç; now runs his own online coaching and personal training business",
+				},
+				{
 					label: "Endurance coaching",
 					text: "UESCA Certified Triathlon Coach and McMillan Running Certified Coach",
 				},
@@ -48,16 +52,8 @@ const ENDURANCE = {
 					text: "certified by NASM (CPT), EREPS (Level 4) and TRX",
 				},
 				{
-					label: "Working with athletes",
-					text: "runs an online coaching business",
-				},
-				{
 					label: "Racing",
-					text: "active age-group athlete and eight-time IRONMAN 70.3 finisher",
-				},
-				{
-					label: "Trade background",
-					text: "previously worked with Uluç at Megatek",
+					text: "active age-group athlete; finisher of eight IRONMAN 70.3 triathlons, three marathons (personal best 3:35) and three intercontinental swims",
 				},
 			],
 		},

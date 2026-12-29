@@ -68,6 +68,25 @@ const Endurance = () => {
 							/>
 						</div>
 
+						<div className="endurance-sections">
+							{ENDURANCE.sections.map((section) => (
+								<section key={section.title}>
+									<h2 className="endurance-heading">
+										{section.title}
+									</h2>
+									<ItemList items={section.items} />
+								</section>
+							))}
+							<section>
+								<h2 className="endurance-heading">
+									{ENDURANCE.status.title}
+								</h2>
+								<p className="endurance-text">
+									{ENDURANCE.status.text}
+								</p>
+							</section>
+						</div>
+
 						<section className="endurance-team">
 							<h2 className="endurance-heading">
 								{ENDURANCE.teamTitle}
@@ -100,25 +119,6 @@ const Endurance = () => {
 								))}
 							</div>
 						</section>
-
-						<div className="endurance-sections">
-							{ENDURANCE.sections.map((section) => (
-								<section key={section.title}>
-									<h2 className="endurance-heading">
-										{section.title}
-									</h2>
-									<ItemList items={section.items} />
-								</section>
-							))}
-							<section>
-								<h2 className="endurance-heading">
-									{ENDURANCE.status.title}
-								</h2>
-								<p className="endurance-text">
-									{ENDURANCE.status.text}
-								</p>
-							</section>
-						</div>
 
 						<section className="endurance-contact">
 							<h2 className="endurance-heading">
