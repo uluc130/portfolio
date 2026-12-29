@@ -2,7 +2,7 @@ const SEO = [
 	{
 		page: "home",
 		description:
-			"Uluç Hoşgelen is a general manager, app developer and triathlete based in Istanbul, building a business for premium endurance brands in Türkiye.",
+			"Uluç Hoşgelen works in international trade, builds apps and races triathlons. Based in Istanbul and building a business for premium endurance brands in Türkiye.",
 		keywords: ["Uluç Hoşgelen", "Uluc Hosgelen", "Istanbul", "triathlete", "app developer"],
 	},
 

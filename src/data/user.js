@@ -19,9 +19,9 @@ const INFO = {
 
 	homepage: {
 		title: "Hi, I’m Uluc Hosgelen",
-		subtitle: "General manager, app developer and triathlete.",
+		subtitle: "I work in trade, build apps and race triathlons.",
 		description:
-			"I have 20+ years of experience in international trade, from purchasing and sales to general management, working mainly with Italian and other European manufacturers. I’m now building a specialist business to bring premium endurance brands to Türkiye. I also build mobile and web apps, and train for triathlons.",
+			"I have 20+ years of experience in international trade, across purchasing, sales and business development, working mainly with Italian and other European manufacturers. I’m now building a specialist business to bring premium endurance brands to Türkiye. I also build mobile and web apps, and train for triathlons.",
 	},
 
 	about: {
