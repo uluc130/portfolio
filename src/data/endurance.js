@@ -1,6 +1,6 @@
 const ENDURANCE = {
 	title: "Bringing premium endurance brands to Türkiye",
-	intro: "I’m Uluç Hoşgelen, a triathlete and general manager based in Istanbul. I’m building a specialist distribution and retail business for a small, curated portfolio of endurance sports and performance nutrition brands.",
+	intro: "I’m Uluç Hoşgelen, a triathlete based in Istanbul with 20+ years in international trade. I’m building a specialist distribution and retail business for a small, curated portfolio of endurance sports and performance nutrition brands.",
 	sections: [
 		{
 			title: "What I bring",
