@@ -1,9 +1,12 @@
 const ENDURANCE = {
 	title: "Bringing premium endurance brands to Türkiye",
-	intro: "I’m Uluç Hoşgelen, a triathlete based in Istanbul with 20+ years in international trade. I’m building a specialist distribution and retail business for a small, curated portfolio of endurance sports and performance nutrition brands.",
-	sections: [
+	intro: "I’m Uluç Hoşgelen, a triathlete based in Istanbul. Together with my brother Kaan, I’m building a business around the sports we love: premium endurance sports nutrition and equipment for athletes in Türkiye. We’re starting with a small range of performance products and plan to expand it over time.",
+	teamTitle: "The team",
+	team: [
 		{
-			title: "What I bring",
+			name: "Uluç",
+			role: "Trade and distribution",
+			photo: "/images/team/uluc.jpg",
 			items: [
 				{
 					label: "Commercial experience",
@@ -32,6 +35,35 @@ const ENDURANCE = {
 			],
 		},
 		{
+			name: "Kaan",
+			role: "Coaching and racing",
+			photo: "/images/team/kaan.jpg",
+			items: [
+				{
+					label: "Endurance coaching",
+					text: "UESCA Certified Triathlon Coach and McMillan Running Certified Coach",
+				},
+				{
+					label: "Personal training",
+					text: "certified by NASM (CPT), EREPS (Level 4) and TRX",
+				},
+				{
+					label: "Working with athletes",
+					text: "runs an online coaching business",
+				},
+				{
+					label: "Racing",
+					text: "active age-group athlete and eight-time IRONMAN 70.3 finisher",
+				},
+				{
+					label: "Trade background",
+					text: "previously worked with Uluç at Megatek",
+				},
+			],
+		},
+	],
+	sections: [
+		{
 			title: "The approach",
 			items: [
 				{
@@ -51,11 +83,11 @@ const ENDURANCE = {
 	],
 	status: {
 		title: "Where things stand",
-		text: "The business is in its set-up phase. I’m currently exploring partnerships with a small number of brands.",
+		text: "The business is in its set-up phase. We’re currently exploring partnerships with a small number of brands.",
 	},
 	contact: {
 		title: "Interested in Türkiye? Let’s talk.",
-		linkText: "Email me",
+		linkText: "Email us",
 		subject: "Endurance brands in Türkiye",
 	},
 };

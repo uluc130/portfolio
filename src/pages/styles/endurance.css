@@ -54,6 +54,48 @@
 	margin-top: 40px;
 }
 
+.endurance-team {
+	margin-top: 40px;
+}
+
+.endurance-team-members {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 30px;
+}
+
+.endurance-member {
+	padding: 25px 30px 15px;
+	border: 1px solid var(--quaternary-color);
+	border-radius: 20px;
+}
+
+.endurance-member-header {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.endurance-member-photo {
+	width: 96px;
+	height: 96px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.endurance-member-name {
+	margin: 0;
+	color: var(--primary-color);
+	font-family: var(--secondary-font);
+	font-size: 22px;
+}
+
+.endurance-member-role {
+	margin: 4px 0 0;
+	color: var(--secondary-color);
+	font-size: 16px;
+}
+
 .endurance-heading {
 	margin: 20px 0 15px;
 	color: var(--primary-color);
@@ -116,6 +158,10 @@
 
 	.endurance-title {
 		font-size: 34px;
+	}
+
+	.endurance-team-members {
+		grid-template-columns: 1fr;
 	}
 
 	.endurance-sections {

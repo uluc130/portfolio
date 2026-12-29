@@ -11,6 +11,16 @@ import ENDURANCE from "../data/endurance";
 
 import "./styles/endurance.css";
 
+const ItemList = ({ items }) => (
+	<ul className="endurance-list">
+		{items.map((item) => (
+			<li key={item.label}>
+				<strong>{item.label}:</strong> {item.text}
+			</li>
+		))}
+	</ul>
+);
+
 const Endurance = () => {
 	useEffect(() => {
 		window.scrollTo(0, 0);
@@ -58,32 +68,57 @@ const Endurance = () => {
 							/>
 						</div>
 
+						<section className="endurance-team">
+							<h2 className="endurance-heading">
+								{ENDURANCE.teamTitle}
+							</h2>
+							<div className="endurance-team-members">
+								{ENDURANCE.team.map((member) => (
+									<div
+										key={member.name}
+										className="endurance-member"
+									>
+										<div className="endurance-member-header">
+											{member.photo && (
+												<img
+													src={member.photo}
+													alt={member.name}
+													className="endurance-member-photo"
+												/>
+											)}
+											<div>
+												<h3 className="endurance-member-name">
+													{member.name}
+												</h3>
+												<p className="endurance-member-role">
+													{member.role}
+												</p>
+											</div>
+										</div>
+										<ItemList items={member.items} />
+									</div>
+								))}
+							</div>
+						</section>
+
 						<div className="endurance-sections">
 							{ENDURANCE.sections.map((section) => (
 								<section key={section.title}>
 									<h2 className="endurance-heading">
 										{section.title}
 									</h2>
-									<ul className="endurance-list">
-										{section.items.map((item) => (
-											<li key={item.label}>
-												<strong>{item.label}:</strong>{" "}
-												{item.text}
-											</li>
-										))}
-									</ul>
+									<ItemList items={section.items} />
 								</section>
 							))}
+							<section>
+								<h2 className="endurance-heading">
+									{ENDURANCE.status.title}
+								</h2>
+								<p className="endurance-text">
+									{ENDURANCE.status.text}
+								</p>
+							</section>
 						</div>
-
-						<section>
-							<h2 className="endurance-heading">
-								{ENDURANCE.status.title}
-							</h2>
-							<p className="endurance-text">
-								{ENDURANCE.status.text}
-							</p>
-						</section>
 
 						<section className="endurance-contact">
 							<h2 className="endurance-heading">

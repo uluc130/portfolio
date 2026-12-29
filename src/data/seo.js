@@ -16,7 +16,7 @@ const SEO = [
 	{
 		page: "endurance",
 		description:
-			"Uluç Hoşgelen is building a specialist distribution and retail business for premium endurance sports and performance nutrition brands in Türkiye.",
+			"Uluç Hoşgelen and Kaan are building a business for premium endurance sports nutrition and equipment in Türkiye.",
 		keywords: ["Uluç Hoşgelen", "endurance", "sports nutrition", "distribution", "Türkiye"],
 	},
 
